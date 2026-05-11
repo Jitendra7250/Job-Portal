@@ -1,0 +1,10 @@
+.parent {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+}
